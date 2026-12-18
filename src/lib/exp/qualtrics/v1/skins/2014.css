@@ -1,0 +1,529 @@
+/*
+ * The Qualtrics 2014 skin, for the question types in use. Values and class names come from the
+ * stylesheet saved with the captured pages. Its viewport queries are container queries here,
+ * because the survey is a frame within a page.
+ */
+
+@layer root, qualtrics-reset;
+
+/* Drop the site's styles, so the survey starts from browser defaults as the original did. */
+@layer qualtrics-reset {
+    .qualtrics-2014,
+    .qualtrics-2014 *,
+    .qualtrics-2014 *::before,
+    .qualtrics-2014 *::after {
+        all: revert;
+    }
+}
+
+.qualtrics-2014 {
+    container-type: inline-size;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    color-scheme: light;
+    background: #fff;
+    color: #525252;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: normal;
+    text-align: left;
+    outline: none;
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+    }
+
+    div,
+    form,
+    fieldset,
+    legend,
+    h2,
+    p {
+        margin: 0;
+        padding: 0;
+    }
+
+    fieldset {
+        border: none;
+        width: 100%;
+        min-width: 0;
+    }
+
+    legend {
+        width: 100%;
+        white-space: normal;
+        font-size: 100%;
+    }
+
+    button,
+    input {
+        font-family: "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        color: #525252;
+    }
+
+    .SkinInner {
+        width: 770px;
+        max-width: 95%;
+        margin: 0 auto;
+        padding-top: 10px;
+        flex: 1;
+    }
+
+    .QuestionOuter {
+        overflow-y: hidden;
+    }
+
+    .QuestionText {
+        display: block;
+        padding: 20px;
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 1.5em;
+    }
+
+    .QuestionBody {
+        position: relative;
+        padding: 0 20px 20px;
+        font-size: 16px;
+        overflow-y: hidden;
+        user-select: none;
+        cursor: default;
+    }
+
+    .TB .QuestionBody {
+        padding: 0;
+    }
+
+    .QuestionOuter.Highlight .Inner {
+        background: hsl(201.875, 100%, 95%);
+    }
+
+    .ValidationError {
+        padding: 5px 0 10px;
+        font-size: 18px;
+        text-align: center;
+        color: #d43a58;
+    }
+
+    .InputText {
+        width: 100%;
+        max-width: 100%;
+        margin: 2px 0;
+        padding: 2px;
+        border: 2px solid #525252;
+        border-radius: 2px;
+        background: transparent;
+
+        &:focus {
+            border-color: #007ac0;
+            outline: 0;
+        }
+    }
+
+    ul.ChoiceStructure,
+    li.Selection {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .Selection {
+        position: relative;
+        clear: left;
+
+        input {
+            position: absolute;
+            opacity: 0;
+            z-index: -1;
+            width: 1px;
+            height: 1px;
+            overflow: hidden;
+        }
+
+        &:first-child .LabelWrapper {
+            margin-top: 5px;
+        }
+    }
+
+    .LabelWrapper {
+        float: left;
+        width: 100%;
+        margin: 0 auto 10px;
+    }
+
+    .clear {
+        clear: both;
+    }
+
+    .SingleAnswer,
+    .MultipleAnswer {
+        display: block;
+        padding: 20px;
+        border-radius: 4px;
+        background: rgba(0, 0, 0, 0.06);
+        text-align: left;
+        vertical-align: 1px;
+        cursor: pointer;
+        transition: background 0.2s ease-in-out;
+
+        > span {
+            display: inline-block;
+        }
+
+        @media (hover: hover) {
+            &:hover {
+                background: rgba(0, 0, 0, 0.11);
+            }
+        }
+
+        &.q-checked {
+            background: #007ac0;
+            color: #fff;
+        }
+    }
+
+    .Selection:has(input:focus-visible) :is(.SingleAnswer, .MultipleAnswer) {
+        outline: -webkit-focus-ring-color auto 5px;
+    }
+
+    .Timing {
+        height: 20px;
+    }
+
+    .Matrix {
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            font-weight: 400;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        thead :is(th, td) {
+            vertical-align: bottom;
+        }
+
+        .c1 {
+            text-align: left;
+        }
+
+        tbody td {
+            padding: 0;
+        }
+
+        input {
+            width: 3em;
+            margin: 2px;
+            padding: 2px;
+            border: 2px solid #525252;
+            border-radius: 2px;
+            background: transparent;
+            text-align: center;
+
+            &:focus {
+                border-color: #007ac0;
+                outline: 0;
+            }
+        }
+    }
+
+    .ChoiceRow {
+        transition: background 0.3s;
+
+        &:hover {
+            background: rgba(0, 0, 0, 0.05);
+        }
+    }
+
+    /* The original draws its sliders with <div>s. These are range inputs that look the same. */
+    input[type="range"] {
+        appearance: none;
+        display: block;
+        width: 100%;
+        height: 20px;
+        margin: 0;
+        background: transparent;
+        opacity: 0.5;
+        cursor: pointer;
+
+        &.activated,
+        &:hover {
+            opacity: 1;
+        }
+
+        &:focus-visible {
+            outline: 2px solid #0da7ff;
+        }
+
+        &::-webkit-slider-runnable-track {
+            height: 8px;
+            border-radius: 40px;
+            background: #ddd;
+        }
+
+        &::-moz-range-track {
+            height: 8px;
+            border-radius: 40px;
+            background: #ddd;
+        }
+
+        &::-webkit-slider-thumb {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            margin-top: -6px;
+            border: none;
+            border-radius: 100%;
+            background: #007ac0;
+            cursor: move;
+        }
+
+        &::-moz-range-thumb {
+            width: 20px;
+            height: 20px;
+            border: none;
+            border-radius: 100%;
+            background: #007ac0;
+            cursor: move;
+        }
+    }
+
+    .Slider {
+        .labels,
+        .numbers {
+            display: table;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .labels li,
+        .numbers li {
+            display: table-cell;
+            text-align: center;
+            vertical-align: bottom;
+
+            &:first-child {
+                text-align: left;
+            }
+
+            &:last-child {
+                text-align: right;
+            }
+        }
+
+        .statement {
+            display: block;
+            padding: 20px 0 10px;
+        }
+
+        .track {
+            position: relative;
+            height: 30px;
+            padding-top: 4px;
+        }
+
+        /* Outlines the track as its border did, without moving the handle */
+        input[type="range"]::-webkit-slider-runnable-track {
+            box-shadow: inset 0 0 0 1px rgba(120, 120, 120, 0.7);
+        }
+
+        input[type="range"]::-moz-range-track {
+            box-shadow: inset 0 0 0 1px rgba(120, 120, 120, 0.7);
+        }
+
+        .sliderToolTip {
+            display: none;
+            position: absolute;
+            bottom: 36px;
+            min-width: 70px;
+            border: 2px solid #696969;
+            border-radius: 4px;
+            background: #fff;
+            font-size: 20px;
+            text-align: center;
+            pointer-events: none;
+            transform: translateX(-50%);
+
+            &::after {
+                content: "";
+                position: absolute;
+                top: 100%;
+                left: 50%;
+                border: 7px solid transparent;
+                border-top: 8px solid #696969;
+                border-bottom: none;
+                transform: translateX(-50%);
+            }
+        }
+
+        input:is(:hover, :active, :focus-visible) + .sliderToolTip {
+            display: block;
+        }
+    }
+
+    .CS {
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 0;
+            font-weight: 400;
+        }
+
+        .ylabel {
+            width: 160px;
+            padding: 10px 10px 10px 0;
+            text-align: right;
+        }
+
+        .LabelDescriptions {
+            display: flex;
+            justify-content: space-around;
+            height: 32px;
+            padding-top: 2px;
+        }
+
+        .xlabel {
+            position: relative;
+            height: 18px;
+
+            span {
+                position: absolute;
+                transform: translateX(-50%);
+            }
+        }
+
+        .value {
+            width: 80px;
+            padding-left: 13px;
+        }
+
+        .ResultsInput {
+            display: block;
+            width: 64px;
+            margin: 0;
+        }
+
+        .total {
+            padding: 5px;
+            font-weight: 700;
+            text-align: right;
+        }
+
+        .totalValue {
+            padding-left: 13px;
+            font-size: 1.2em;
+            font-weight: 700;
+        }
+    }
+
+    .Buttons {
+        margin-top: 50px;
+        padding: 20px;
+        text-align: right;
+        overflow: auto;
+    }
+
+    .NextButton {
+        appearance: none;
+        margin: 0;
+        padding: 8px 20px;
+        border: none;
+        border-radius: 4px;
+        background: #007ac0;
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.3s;
+
+        &:focus {
+            background: #009af3;
+        }
+
+        &:focus-visible {
+            outline: -webkit-focus-ring-color auto 5px;
+        }
+
+        @media (hover: hover) {
+            &:hover {
+                background: #006aa7;
+            }
+        }
+
+        &:active {
+            background: #004974;
+        }
+    }
+
+    .Plug {
+        display: flex;
+        justify-content: end;
+
+        span {
+            height: 40px;
+            padding: 12px 24px;
+            border-radius: 5px 0 0;
+            background: rgba(61, 61, 68, 0.3);
+            color: #fff;
+            font-size: 14px;
+        }
+    }
+
+    @container (max-width: 768px) {
+        .QuestionText {
+            padding: 10px;
+        }
+
+        .QuestionBody {
+            padding: 0 10px 10px;
+        }
+
+        .Buttons {
+            padding: 10px;
+        }
+
+        .Plug {
+            justify-content: center;
+
+            span {
+                background: none;
+                color: #525252;
+            }
+        }
+    }
+
+    @container (max-width: 480px) {
+        .Matrix .c1 {
+            width: auto !important;
+        }
+
+        .CS .ylabel {
+            width: auto;
+            font-size: 14px;
+        }
+
+        .SingleAnswer,
+        .MultipleAnswer {
+            padding: 10px clamp(5px, 4%, 100%);
+        }
+
+        .Buttons {
+            margin-top: 0;
+        }
+    }
+}

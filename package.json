@@ -7,6 +7,7 @@
     "imports": {
         "#lib": "./src/lib/index.ts",
         "#lib/*": "./src/lib/*",
+        "#archive/*": "./src/routes/archive/*",
         "#exp/*": "./src/routes/exp/*"
     },
     "scripts": {

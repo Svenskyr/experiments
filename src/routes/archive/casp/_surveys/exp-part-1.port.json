@@ -1,0 +1,111 @@
+{
+    "id": "exp-part-1",
+    "source": "../../../../../references/CASP_Exp_1_Part_1.qsf",
+    "title": "Experiment 1, Part 1: Social Preferences",
+    "controls": [
+        {
+            "id": "scenario-order",
+            "label": "Scenario order",
+            "options": [
+                {
+                    "label": "Dictator → Trust → Prisoner's Dilemma",
+                    "picks": {
+                        "FL_30": [
+                            "FL_42"
+                        ],
+                        "FL_111": [
+                            "FL_48"
+                        ]
+                    }
+                },
+                {
+                    "label": "Dictator → Prisoner's Dilemma → Trust",
+                    "picks": {
+                        "FL_30": [
+                            "FL_42"
+                        ],
+                        "FL_111": [
+                            "FL_49"
+                        ]
+                    }
+                },
+                {
+                    "label": "Trust → Dictator → Prisoner's Dilemma",
+                    "picks": {
+                        "FL_30": [
+                            "FL_97"
+                        ],
+                        "FL_112": [
+                            "FL_100"
+                        ]
+                    }
+                },
+                {
+                    "label": "Trust → Prisoner's Dilemma → Dictator",
+                    "picks": {
+                        "FL_30": [
+                            "FL_97"
+                        ],
+                        "FL_112": [
+                            "FL_104"
+                        ]
+                    }
+                },
+                {
+                    "label": "Prisoner's Dilemma → Dictator → Trust",
+                    "picks": {
+                        "FL_30": [
+                            "FL_86"
+                        ],
+                        "FL_110": [
+                            "FL_89"
+                        ]
+                    }
+                },
+                {
+                    "label": "Prisoner's Dilemma → Trust → Dictator",
+                    "picks": {
+                        "FL_30": [
+                            "FL_86"
+                        ],
+                        "FL_110": [
+                            "FL_93"
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "dropFlow": {
+        "FL_161": "Sends repeat participants away by matching a list of real student IDs."
+    },
+    "replace": [
+        {
+            "pattern": "(id=\"invitationCode\"[^>]*>)[^<]*",
+            "with": "$1EXAMPLE-CODE",
+            "reason": "Real lab sign-up code."
+        }
+    ],
+    "forbid": [
+        "\\bG\\d{6,}"
+    ],
+    "allow": [
+        "G12345678",
+        "G123456789"
+    ],
+    "messages": {
+        "MS_00VP9mMtbNgthsy/VE_CUSTOM_VALIDATION_1": "Please follow the example format: \"G123456789\""
+    },
+    "behaviors": {
+        "QID1216457202": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID129": {
+            "kind": "copy-code"
+        }
+    }
+}

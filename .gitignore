@@ -33,6 +33,7 @@ vite.config.ts.timestamp-*
 .vscode
 .supabase
 .cursor
+references/
 
 # Generated Beamer figures
 export/ccg-figures/

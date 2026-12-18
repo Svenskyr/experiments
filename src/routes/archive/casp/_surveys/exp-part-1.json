@@ -1,0 +1,1407 @@
+{
+    "id": "exp-part-1",
+    "title": "Experiment 1, Part 1: Social Preferences",
+    "skin": "*2014",
+    "css": "",
+    "nextLabel": "Next",
+    "controls": [
+        {
+            "id": "scenario-order",
+            "label": "Scenario order",
+            "options": [
+                {
+                    "label": "Dictator → Trust → Prisoner's Dilemma",
+                    "picks": {
+                        "FL_30": [
+                            "FL_42"
+                        ],
+                        "FL_111": [
+                            "FL_48"
+                        ]
+                    }
+                },
+                {
+                    "label": "Dictator → Prisoner's Dilemma → Trust",
+                    "picks": {
+                        "FL_30": [
+                            "FL_42"
+                        ],
+                        "FL_111": [
+                            "FL_49"
+                        ]
+                    }
+                },
+                {
+                    "label": "Trust → Dictator → Prisoner's Dilemma",
+                    "picks": {
+                        "FL_30": [
+                            "FL_97"
+                        ],
+                        "FL_112": [
+                            "FL_100"
+                        ]
+                    }
+                },
+                {
+                    "label": "Trust → Prisoner's Dilemma → Dictator",
+                    "picks": {
+                        "FL_30": [
+                            "FL_97"
+                        ],
+                        "FL_112": [
+                            "FL_104"
+                        ]
+                    }
+                },
+                {
+                    "label": "Prisoner's Dilemma → Dictator → Trust",
+                    "picks": {
+                        "FL_30": [
+                            "FL_86"
+                        ],
+                        "FL_110": [
+                            "FL_89"
+                        ]
+                    }
+                },
+                {
+                    "label": "Prisoner's Dilemma → Trust → Dictator",
+                    "picks": {
+                        "FL_30": [
+                            "FL_86"
+                        ],
+                        "FL_110": [
+                            "FL_93"
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "blocks": {
+        "BL_dj0m2nBNfcpkQbI": {
+            "id": "BL_dj0m2nBNfcpkQbI",
+            "pages": [
+                [
+                    "QID1216457202"
+                ],
+                [
+                    "QID127"
+                ]
+            ]
+        },
+        "BL_cNINXFKnV5JW00S": {
+            "id": "BL_cNINXFKnV5JW00S",
+            "pages": [
+                [
+                    "QID1216457205"
+                ],
+                [
+                    "QID87"
+                ],
+                [
+                    "QID93"
+                ]
+            ]
+        },
+        "BL_3lnpzPuOniLPtBk": {
+            "id": "BL_3lnpzPuOniLPtBk",
+            "pages": [
+                [
+                    "QID1216457206"
+                ],
+                [
+                    "QID88"
+                ],
+                [
+                    "QID95"
+                ],
+                [
+                    "QID1216457207"
+                ]
+            ]
+        },
+        "BL_bmtVGYclqiuXUUu": {
+            "id": "BL_bmtVGYclqiuXUUu",
+            "pages": [
+                [
+                    "QID1216457208"
+                ],
+                [
+                    "QID89"
+                ],
+                [
+                    "QID96"
+                ],
+                [
+                    "QID1216457209"
+                ],
+                [
+                    "QID1216457210"
+                ]
+            ],
+            "order": {
+                "slots": [
+                    "QID1216457208",
+                    "QID89",
+                    "QID96",
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "QID1216457209",
+                    "QID1216457210"
+                ]
+            },
+            "perPage": 1
+        },
+        "BL_9mKoag7au9Hj8UK": {
+            "id": "BL_9mKoag7au9Hj8UK",
+            "pages": [
+                [
+                    "QID1216457211"
+                ],
+                [
+                    "QID91"
+                ],
+                [
+                    "QID97"
+                ],
+                [
+                    "QID1216457212"
+                ]
+            ]
+        },
+        "BL_6tiXzhJ8eshoZW6": {
+            "id": "BL_6tiXzhJ8eshoZW6",
+            "pages": [
+                [
+                    "QID1216457213"
+                ],
+                [
+                    "QID129"
+                ]
+            ]
+        }
+    },
+    "questions": {
+        "QID1216457202": {
+            "id": "QID1216457202",
+            "tag": "QID1216457202",
+            "type": "text",
+            "html": "<span style=\"font-size:26px;\"><span style=\"line-height:115%\"><b>Welcome</b></span></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\">You are participating in a study on decision-making. The study consists of two parts. This is the beginning of Part 1.</span></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\">Part 1 of this study will take up to <strong>10 minutes</strong> to complete.<br />\n<br />\nYou will receive a <strong>participation fee</strong> of <strong>${e://Field/Showup_Fee}</strong> for completing this study. In addition, you will be able to earn<b> additional payments</b>. To be eligible for payment, you must complete both Part 1 and Part 2. <b>You will receive all your payments only after the end of Part 2.</b></span> Part 2 will take place in the lab at a later date.<br />\n<br />\n<span style=\"line-height:115%\">The study is anonymous. Your identity will not be revealed to others, and the identity of others will not be revealed to you. This study is approved by the Institutional Review Boards of George Mason University and Austin Peay State University under the condition that there is no deception. All the information that we provide is true.</span></span><br />\n&nbsp;\n<div><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><strong>By continuing to the next screen, you consent to participate in this study.</strong> For more details about your consent, click on &ldquo;View consent form&quot; below before continuing.</span></span></div>",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": false
+            },
+            "behavior": {
+                "kind": "disclosure",
+                "label": "View Consent Form",
+                "html": "<br>\n<span style=\"font-size:13px;\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Aptos&quot;,sans-serif\"><strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">INTRODUCTION</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">George Mason University and Austin Peay State University support the practice of protection for human subjects participating in research. The following information is provided to help you decide whether you wish to participate in the present study. You retain the right to refuse to participate in this study. You should be aware that even if you consent to participate in this study, you may withdraw from this study at any time without consequence. If you choose to withdraw from this study, it will not affect your relationship with Austin Peay State University, or the services it may provide to you.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">PURPOSE</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">The purpose of this study is to understand individual and strategic decision making.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">PROCEDURES</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">This study has two parts. Participation in this study involves completing both parts.</span></span></span></span><br>\n<br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Aptos&quot;,sans-serif\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">In Part 1, you will make decisions that affect the amount of compensation that you and other subjects will earn. Part 1 is completed on any computer that you have access to. Part 1 will take approximately 10 minutes and must be completed at least 120 hours (5 days) before Part 2. If Part 1 is not completed, then you will be ineligible for Part 2.</span></span></span></span><br>\n<br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Aptos&quot;,sans-serif\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">In Part 2, you will make decisions and perform tasks that affect the amount of compensation that you will earn. Part 2 is completed in the ICES Fairfax Laboratory, Enterprise Building Room 419B. Part 2 will take up to 50 minutes.</span></span></span></span><br>\n<br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Aptos&quot;,sans-serif\"><strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">RISKS</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are no foreseeable risks for participating in this research.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">BENEFITS</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are no benefits to you as a participant other than to further research in economic decision making.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">COMPENSATION</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If you complete both parts of this experiment, you will earn a $10 show-up fee plus bonus earnings from the experiment. Bonus earnings are affected by your and others’ decisions in Parts 1 and 2 of the experiment. In total, you may earn a minimum of $10 and a maximum of $52. You will receive your earnings in the lab at the end of Part 2 of the experiment.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">CONFIDENTIALITY</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">The data in this research will be confidential. Names and other personal information will not be placed on surveys or other research data. Your Mason G# or NetID may be used to connect your decisions in Part 1 to Part 2. You will make all of your decisions anonymously. </span></span></span></span><br>\n<br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">While it is understood that no computer transmission can be perfectly secure, reasonable efforts will be made to protect the confidentiality of your transmissions. The de-identified data could be used for future research without additional consent from participants. The Institutional Review Board (IRB) committee that monitors research on human subjects may inspect study records during internal auditing procedures and are required to keep all information confidential.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">PARTICIPATION</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">You must be 18 years or older to take part in the study. Your participation is voluntary, and you may withdraw from the study at any time and for any reason. If you decide not to participate or if you withdraw from the study, there is no penalty or loss of benefits to which you are otherwise entitled. There are no costs to you or any other party. Under the U.S. federal tax law you may have individual responsibilities for disclosing the dollar value of the incentive received on this study.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">CANCELLING THIS CONSENT</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">You may withdraw your consent to participate in this study at any time. If you choose to withdraw from the study before data collection is completed, any collected data will be destroyed and not used.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">CONTACT</span></span></strong><br>\n<span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">This research is being conducted by Prof. Elif Demiral of Austin Peay State University and Prof. Johanna Mollerstrom of George Mason University. Dr. Mollerstrom may be reached at jmollers@gmu.edu for questions or to report a research-related problem. You may contact the George Mason University Institutional Review Board at irb@gmu.edu if you have questions or comments regarding your rights as a participant in the research.</span></span><br>\n<br>\n<strong><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">CONSENT</span></span></strong><br>\n<b><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">By continuing to the next screen, you confirm that you have read this form and consent to participation in this study.</span></span></b></span>\n<br>\n<br>"
+            }
+        },
+        "QID127": {
+            "id": "QID127",
+            "tag": "QID127",
+            "type": "short-text",
+            "html": "<span style=\"font-size:16px;\">Your Mason G# will be used to link your participation in Parts 1 and 2. Your G# will not be used for any other type of identification and will be deleted from our data after you complete Part 2 of the experiment.<br />\n<br />\nPlease enter your Mason G# (e.g., G12345678):</span>",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "defaultText": "G",
+            "validation": {
+                "required": true,
+                "custom": {
+                    "kind": "value",
+                    "qid": "QID127",
+                    "key": "TEXT",
+                    "op": "MatchesRegex",
+                    "value": "G\\d{4,12}$"
+                },
+                "message": "Please follow the example format: \"G123456789\""
+            }
+        },
+        "QID1216457205": {
+            "id": "QID1216457205",
+            "tag": "QID1216457205",
+            "type": "radio",
+            "html": "<span style=\"font-size:26px;\"><span style=\"line-height:115%\"><strong>Instructions</strong></span></span>\n<p>&nbsp;</p>\n\n<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">Please read these instructions carefully. You may earn an additional payment of </span></span>${e://Field/Comprehension_Payment} for each question about the instructions that you correctly answer<span style=\"line-height:115%\"><span style=\"line-height:115%\">. You will have two attempts for each question.</span></span></span><br />\n<br />\n<span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">In this online experiment, there are <b>three scenarios</b>. Each scenario involves <b>two participants</b>: you, and one other participant that you will be randomly grouped with. Because there are three scenarios, you may be grouped with three other unique participants. <span style=\"line-height:107%\">You will never learn any information about the identity of your group members for any scenario, such as their name, age, or gender.</span></span></span></span></p>\n<br />\n<span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\"><span style=\"line-height:107%\">For each scenario, you and the other participant will be randomly assigned the roles of <b>Player 1</b> or <b>Player 2</b>. Since you may be assigned either role, you will be asked to make decisions for all scenarios in which you could be Player 1 or Player 2. These decisions will influence the payoffs received by both you and the other participant.</span></span></span></span><br />\n<br />\n<span style=\"font-size:12.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">At the end of the study, <b>one of the three scenarios </b>will be randomly selected for implementation and payment purposes. The decisions you made in the randomly-selected scenario will determine your and the other participant&rsquo;s payoffs</span></span></span>.<br />\n<br />\n<span style=\"font-size:19px;\"><span style=\"line-height:115%\"><b><span style=\"line-height:115%\">Comprehension Question</span></b></span></span><br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><i><span style=\"line-height:115%\">You may only proceed once you answer the question correctly.</span></i><br />\n<span style=\"line-height:115%\">According to the instructions above, which statement below is <b>true?<i> </i></b><i>Select only one answer.</i></span></span></span>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are three scenarios. <strong><span style=\"font-family:&quot;Arial&quot;,sans-serif\">All three scenarios</span></strong> will be used to calculate your bonus payment.</span></span></span></div>"
+                },
+                {
+                    "id": "2",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are three scenarios. <strong><span style=\"font-family:&quot;Arial&quot;,sans-serif\">One scenario</span></strong> will be randomly selected to calculate your bonus payment.</span></span></span></div>"
+                },
+                {
+                    "id": "3",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are three scenarios. <b>The last scenario</b> will be used to calculate your bonus payment.</span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID87": {
+            "id": "QID87",
+            "tag": "QID87",
+            "type": "radio",
+            "html": "<div style=\"text-align: center;\"><span style=\"font-size:22px;\"><span style=\"line-height:115%\"><span style=\"color:#990000;\">Please check your answer and try again.</span></span></span></div>\n<br />\n<span style=\"font-size:26px;\"><span style=\"line-height:115%\"><strong>Instructions</strong></span></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">Please read these instructions carefully. You will be asked questions to confirm that you have read the instructions.</span></span></span><br />\n<br />\n<span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">In this online experiment, there are <b>three scenarios</b>. Each scenario involves <b>two participants</b>: you, and one other participant that you will be randomly grouped with. Because there are three scenarios, you may be grouped with three other unique participants. <span style=\"line-height:107%\">You will never learn any information about the identity of your group members for any scenario, such as their name, age, or gender.</span></span></span></span><br />\n<br />\n<span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\"><span style=\"line-height:107%\">For each scenario, you and the other participant will be randomly assigned the roles of <b>Player 1</b> or <b>Player 2</b>. Since you may be assigned either role, you will be asked to make decisions for all scenarios in which you could be Player 1 or Player 2. These decisions will influence the payoffs received by both you and the other participant.</span></span></span></span><br />\n<br />\n<span style=\"font-size:12.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">At the end of the study, <b>one of the three scenarios </b>will be randomly selected for implementation and payment purposes. The decisions you made in the randomly-selected scenario will determine your and the other participant&rsquo;s payoffs</span></span></span>.<br />\n<br />\n<span style=\"font-size:19px;\"><span style=\"line-height:115%\"><b><span style=\"line-height:115%\">Comprehension Question</span></b></span></span><br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><i><span style=\"line-height:115%\">You may only proceed once you answer the question correctly.</span></i><br />\n<span style=\"line-height:115%\">According to the instructions above, which statement below is <b>true?<i> </i></b><i>Select only one answer.</i></span></span></span>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are three scenarios. <strong><span style=\"font-family:&quot;Arial&quot;,sans-serif\">All three scenarios</span></strong> will be used to calculate your bonus payment.</span></span></span></div>"
+                },
+                {
+                    "id": "2",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are three scenarios. <strong><span style=\"font-family:&quot;Arial&quot;,sans-serif\">One scenario</span></strong> will be randomly selected to calculate your bonus payment.</span></span></span></div>"
+                },
+                {
+                    "id": "3",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">There are three scenarios. <b>The last scenario</b> will be used to calculate your bonus payment.</span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "choice",
+                "qid": "QID1216457205",
+                "choiceId": "2",
+                "selected": false
+            },
+            "validation": {
+                "required": true
+            }
+        },
+        "QID93": {
+            "id": "QID93",
+            "tag": "QID93",
+            "type": "text",
+            "html": "<span style=\"font-size:19px;\"><span style=\"color:#c0392b;\">The correct answer is: <strong>One scenario</strong> will be randomly selected to calculate your bonus payment.</span></span><br />\n<br />\n<span style=\"font-size:12.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">At the end of the study, <b>one of the three scenarios </b>will be randomly selected for implementation and payment purposes. The decisions you made in the randomly-selected scenario will determine your and the other participant&rsquo;s payoffs</span></span></span>.",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "and",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457205",
+                        "choiceId": "2",
+                        "selected": false
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID87",
+                        "choiceId": "2",
+                        "selected": false
+                    }
+                ]
+            },
+            "validation": {
+                "required": false
+            }
+        },
+        "QID1216457206": {
+            "id": "QID1216457206",
+            "tag": "QID1216457206",
+            "type": "radio",
+            "html": "<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_1}: Instructions</span></strong></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">Consider a scenario in which</span> <span style=\"line-height:115%\">Player 1 can either &quot;keep more&quot; money for themselves or &quot;split&quot; money between themselves and Player 2.</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">If <b>Player 1 keeps more,</b> Player 1 receives $10 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">If <b>Player 1 splits, </b>Player 1 receives $5 and Player 2 receives $5.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br />\n<span style=\"font-size:19px;\"><span style=\"line-height:115%\"><b><span style=\"line-height:115%\">Comprehension Question</span></b></span></span><br />\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">According to the instructions above, which statement below is <b>true? </b><i>Select only one answer.</i></span></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div class=\"CxSpFirst\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\"><span style=\"line-height:115%\">If <b>Player 1 keeps more,</b> Player 1 receives $10 and Player 2 receives $0.</span></span></span></span></span></div>"
+                },
+                {
+                    "id": "2",
+                    "html": "<div class=\"CxSpFirst\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\"><span style=\"line-height:115%\">If <b>Player 1 splits, </b>Player 1 receives $7 and Player 2 receives $3.</span></span></span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID88": {
+            "id": "QID88",
+            "tag": "QID88",
+            "type": "radio",
+            "html": "<p style=\"text-align: center;\"><span style=\"font-size:22px;\"><span style=\"line-height:115%\"><span style=\"color:#990000;\">Please check your answer and try again.</span></span></span></p>\n\n<p><br>\n<span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_1}: Instructions</span></strong></span><br>\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\"><br></span></span></span></p><p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">Consider a scenario in which</span> <span style=\"line-height:115%\">Player 1 can either \"keep more\" money for themselves or \"split\" money between themselves and Player 2.</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">If <b>Player 1 keeps more,</b> Player 1 receives $10 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">If <b>Player 1 splits, </b>Player 1 receives $5 and Player 2 receives $5.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br>\n<span style=\"font-size:19px;\"><span style=\"line-height:115%\"><b><span style=\"line-height:115%\">Comprehension Question</span></b></span></span><br>\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">According to the instructions above, which statement below is <b>true? </b><i>Select only one answer.</i></span></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div class=\"CxSpFirst\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\"><span style=\"line-height:115%\">If <b>Player 1 keeps more,</b> Player 1 receives $10 and Player 2 receives $0.</span></span></span></span></span></div>"
+                },
+                {
+                    "id": "2",
+                    "html": "<div class=\"CxSpFirst\"><span style=\"font-size:12pt\"><span style=\"line-height:115%\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\"><span style=\"line-height:115%\">If <b>Player 1 splits, </b>Player 1 receives $7 and Player 2 receives $3.</span></span></span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "choice",
+                "qid": "QID1216457206",
+                "choiceId": "1",
+                "selected": false
+            },
+            "validation": {
+                "required": true
+            }
+        },
+        "QID95": {
+            "id": "QID95",
+            "tag": "QID95",
+            "type": "text",
+            "html": "<p style=\"text-align: left;\"><span style=\"font-size:19px;\"><span style=\"color:#c0392b;\">The correct answer is: If Player 1 keeps more, Player 1 receives $10 and Player 2 receives $0.</span></span><br>\n&nbsp;</p>\n\n<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_1}: Instructions</span></strong></span><br>\n<span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\"><br></span></span></span></p><p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">Consider a scenario in which</span> <span style=\"line-height:115%\">Player 1 can either \"keep more\" money for themselves or \"split\" money between themselves and Player 2.</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">If <b>Player 1 keeps more,</b> Player 1 receives $10 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"line-height:115%\"><span style=\"line-height:115%\">If <b>Player 1 splits, </b>Player 1 receives $5 and Player 2 receives $5.</span></span></span></p>\n\t</li>\n</ul>\n\n<p>&nbsp;</p>",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "and",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457206",
+                        "choiceId": "1",
+                        "selected": false
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID88",
+                        "choiceId": "1",
+                        "selected": false
+                    }
+                ]
+            },
+            "validation": {
+                "required": false
+            }
+        },
+        "QID1216457207": {
+            "id": "QID1216457207",
+            "tag": "QID1216457207",
+            "type": "radio",
+            "html": "<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_1}: Player 1 Choice</span></strong></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">Please make the following decision as <b>Player 1</b> in this scenario.</span></span></span></span></p>\n\n<ul>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\">If <strong>Player 1 keeps more</strong>, Player 1 <span style=\"line-height:normal\">receive $10 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 splits</b>,<b> </b>Player 1 receive $5 and Player 2 receives $5.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">Given the possible outcomes above, which action do you want to choose as Player 1?</span></span></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "Keep more"
+                },
+                {
+                    "id": "2",
+                    "html": "Split"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID1216457208": {
+            "id": "QID1216457208",
+            "tag": "QID1216457208",
+            "type": "radio",
+            "html": "<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_2}: Instructions</span></strong></span><br />\n<br />\n<span style=\"font-size:12.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">Consider a scenario in which Player 1 can either &quot;trust&quot; or &quot;distrust&quot; Player 2. If Player 1 trusts Player 2, Player 2 can either &quot;reward&quot; or &quot;punish&quot; Player 1&#39;s trust.</span></span></span></p>\n\n<ul>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 distrusts </b>Player 2, Player 1 receives $5 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 trusts</b> and <b>Player 2 rewards</b> their trust, Player 1 receives $7 and Player 2 receives $8.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 trusts</b> and <b>Player 2 punishes</b> their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br />\n<span style=\"font-size:19px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><b><span style=\"line-height:107%\">Comprehension Question</span></b></span></span></span><br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">According to the instructions above, which statement below is <b>true?</b> <i>Select only one answer</i></span></span><i>.</i></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 trusts</b> and <b>Player 2 rewards</b> their trust, Player 1 receives $5 and Player 2 receives $5.</span></span></span></div>\n"
+                },
+                {
+                    "id": "2",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 trusts</b> and <b>Player 2 punishes</b> their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span></div>"
+                },
+                {
+                    "id": "3",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 distrusts </b>Player 2, Player 1 receives $7 and Player 2 receives $0.</span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID89": {
+            "id": "QID89",
+            "tag": "QID89",
+            "type": "radio",
+            "html": "<p style=\"text-align: center;\"><span style=\"font-size:22px;\"><span style=\"line-height:115%\"><span style=\"color:#990000;\">Please check your answer and try again.</span></span></span><br />\n&nbsp;</p>\n\n<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_2}: Instructions</span></strong></span><br />\n&nbsp;</p>\n\n<p><span style=\"font-size:12.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">Consider a scenario in which Player 1 can either &quot;trust&quot; or &quot;distrust&quot; Player 2. If Player 1 trusts Player 2, Player 2 can either &quot;reward&quot; or &quot;punish&quot; Player 1&#39;s trust.</span></span></span></p>\n\n<ul>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 distrusts </b>Player 2, Player 1 receives $10 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 trusts</b> and <b>Player 2 rewards</b> their trust, Player 1 receives $10 and Player 2 receives $10.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 trusts</b> and <b>Player 2 punishes</b> their trust, Player 1 receives $0 and Player 2 receives $20.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br />\n<span style=\"font-size:19px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><b><span style=\"line-height:107%\">Comprehension Question</span></b></span></span></span><br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">According to the instructions above, which statement below is <b>true?</b> <i>Select only one answer</i></span></span><i>.</i></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 trusts</b> and <b>Player 2 rewards</b> their trust, Player 1 receives $5 and Player 2 receives $5.</span></span></span></div>"
+                },
+                {
+                    "id": "2",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 trusts</b> and <b>Player 2 punishes</b> their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span></div>"
+                },
+                {
+                    "id": "3",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 distrusts </b>Player 2, Player 1 receives $7 and Player 2 receives $0.</span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2",
+                    "3"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "choice",
+                "qid": "QID1216457208",
+                "choiceId": "2",
+                "selected": false
+            },
+            "validation": {
+                "required": true
+            }
+        },
+        "QID96": {
+            "id": "QID96",
+            "tag": "QID96",
+            "type": "text",
+            "html": "<p style=\"text-align: left;\"><span style=\"font-size:16px;\"><span style=\"color:#c0392b;\"><span style=\"line-height:115%\">The correct answer is: If <strong>Player 1 trusts</strong> and <strong>Player 2 punishes</strong> their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span><br />\n&nbsp;</p>\n\n<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_2}: Instructions</span></strong></span><br />\n&nbsp;</p>\n\n<p><span style=\"font-size:12.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">Consider a scenario in which Player 1 can either &quot;trust&quot; or &quot;distrust&quot; Player 2. If Player 1 trusts Player 2, Player 2 can either &quot;reward&quot; or &quot;punish&quot; Player 1&#39;s trust.</span></span></span></p>\n\n<ul>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 distrusts </b>Player 2, Player 1 receives $5 and Player 2 receives $0.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 trusts</b> and <b>Player 2 rewards</b> their trust, Player 1 receives $7 and Player 2 receives $8.</span></span></span></p>\n\t</li>\n\t<li>\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 trusts</b> and <b>Player 2 punishes</b> their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span></p>\n\t</li>\n</ul>\n\n<p>&nbsp;</p>",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "and",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457208",
+                        "choiceId": "2",
+                        "selected": false
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID89",
+                        "choiceId": "2",
+                        "selected": false
+                    }
+                ]
+            },
+            "validation": {
+                "required": false
+            }
+        },
+        "QID1216457209": {
+            "id": "QID1216457209",
+            "tag": "QID1216457209",
+            "type": "radio",
+            "html": "<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_2}: Player 2 Choice</span></strong></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">Given that Player 1 chose to &quot;trust&quot; Player 2, please make the following decision as <b>Player 2</b> in this scenario.</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\" style=\"margin-left:16px; text-align:justify\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If Player 1 trusts and <b>Player 2 rewards</b> their trust, Player 1 receives $7 and Player 2 receives $8.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\" style=\"margin-left:16px; text-align:justify\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If Player 1 trusts and <b>Player 2 punishes</b> their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span></p>\n\t</li>\n</ul>\n\n<p class=\"CxSpMiddle\" style=\"margin-left: 16px; text-align: justify;\"><br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">Given the possible outcomes above, which action do you want to choose as Player 2?</span></span></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "Reward"
+                },
+                {
+                    "id": "2",
+                    "html": "Punish"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID1216457210": {
+            "id": "QID1216457210",
+            "tag": "QID1216457210",
+            "type": "radio",
+            "html": "<span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_2}: Player 1 Choice</span></strong></span><br />\n<br />\n<span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">Please make the following decision as <strong>Player 1</strong> in this scenario.</span></span></span>\n<ul>\n\t<li class=\"CxSpMiddle\" style=\"margin-left:16px; text-align:justify\"><span style=\"font-size:12pt\"><span style=\"line-height:normal\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 distrusts </b>Player 2, Player 1 receives $5 and Player 2 receives $0.</span></span></span></span></li>\n\t<li class=\"CxSpMiddle\" style=\"margin-left:16px; text-align:justify\"><span style=\"font-size:12pt\"><span style=\"line-height:normal\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 trusts</b> and Player 2 rewards their trust, Player 1 receives $7 and Player 2 receives $8.</span></span></span></span></li>\n\t<li class=\"CxSpMiddle\" style=\"margin-left:16px; text-align:justify\"><span style=\"font-size:12pt\"><span style=\"line-height:normal\"><span style=\"tab-stops:list .5in\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 1 trusts</b> and Player 2 punishes their trust, Player 1 receives $3 and Player 2 receives $12.</span></span></span></span></li>\n</ul>\n<br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">Given the possible outcomes above, which action do you want to choose as Player 1?</span></span></span></span>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "Trust"
+                },
+                {
+                    "id": "2",
+                    "html": "Distrust"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID1216457211": {
+            "id": "QID1216457211",
+            "tag": "QID1216457211",
+            "type": "radio",
+            "html": "<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_3}: Instructions</span></strong></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">Consider a scenario in which both Player 1 and Player 2 can either &quot;cooperate&quot; or &quot;defect.&quot;</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 defects</b>, Player 1 receives $4 and Player 2 receives $4.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 cooperates</b>, Player 1 receives $7 and Player 2 dollars $3.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 defects</b>, Player 1 receives $3 and Player 2 receives $7.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 cooperates</b>, Player 1 receives $6 and Player 2 receives $6.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br />\n<span style=\"font-size:19px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\"><b>Comprehension Question</b></span></span></span><br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">According to the instructions above, which statement below is <b>true?</b> <i>Select only one answer</i></span></span><i>.</i></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 2 defects</b>, Player 1 receives more by defecting.</span></span></span></div>"
+                },
+                {
+                    "id": "2",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 2 cooperates</b>, Player 1 receives more by cooperating.</span></span></span></div>\n"
+                },
+                {
+                    "id": "3",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>both Player 1 </b>and<b> Player 2 cooperate</b>, both receive $4.</span></span></span></div>"
+                },
+                {
+                    "id": "4",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>both Player 1 </b>and<b> Player 2 defect</b>, both receive $3.</span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null,
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID91": {
+            "id": "QID91",
+            "tag": "QID91",
+            "type": "radio",
+            "html": "<p style=\"text-align: center;\"><span style=\"font-size:22px;\"><span style=\"line-height:115%\"><span style=\"color:#990000;\">Please check your answer and try again.</span></span></span></p>\n\n<p><br>\n<span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_3}: Instructions</span></strong></span><br>\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\"><br></span></span></span></p><p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">Consider a scenario in which both Player 1 and Player 2 can either \"cooperate\" or \"defect.\"</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 defects</b>, Player 1 receives $4 and Player 2 receives $4.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 cooperates</b>, Player 1 receives $7 and Player 2 dollars $3.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 defects</b>, Player 1 receives $3 and Player 2 receives $7.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 cooperates</b>, Player 1 receives $6 and Player 2 receives $6.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br>\n<span style=\"font-size:19px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\"><b>Comprehension Question</b></span></span></span><br>\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">According to the instructions above, which statement below is <b>true?</b> <i>Select only one answer</i></span></span><i>.</i></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 2 defects</b>, Player 1 receives more by defecting.</span></span></span></div>\n"
+                },
+                {
+                    "id": "2",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>Player 2 cooperates</b>, Player 1 receives more by cooperating.</span></span></span></div>\n"
+                },
+                {
+                    "id": "3",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>both Player 1 </b>and<b> Player 2 cooperate</b>, both receive $4.</span></span></span></div>"
+                },
+                {
+                    "id": "4",
+                    "html": "<div style=\"margin-left:8px\"><span style=\"font-size:12pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Arial&quot;,sans-serif\">If <b>both Player 1 </b>and<b> Player 2 defect</b>, both receive $3.</span></span></span></div>"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null,
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "choice",
+                "qid": "QID1216457211",
+                "choiceId": "1",
+                "selected": false
+            },
+            "validation": {
+                "required": true
+            }
+        },
+        "QID97": {
+            "id": "QID97",
+            "tag": "QID97",
+            "type": "text",
+            "html": "<p style=\"text-align: left;\"><span style=\"color:#c0392b;\"><span style=\"font-size:16px;\"><span style=\"line-height:115%\">The correct answer is: If <strong>Player 2 defects</strong>, Player 1 receives more by defecting.</span></span></span></p>\n\n<p><br>\n<span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_3}: Instructions</span></strong></span><br>\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\"><br></span></span></span></p><p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">Consider a scenario in which both Player 1 and Player 2 can either \"cooperate\" or \"defect.\"</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 defects</b>, Player 1 receives $4 and Player 2 receives $4.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 cooperates</b>, Player 1 receives $7 and Player 2 dollars $3.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 defects</b>, Player 1 receives $3 and Player 2 receives $7.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 cooperates</b>, Player 1 receives $6 and Player 2 receives $6.</span></span></span></p>\n\t</li>\n</ul>\n\n<p>&nbsp;</p>",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "when": {
+                "kind": "and",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457211",
+                        "choiceId": "1",
+                        "selected": false
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID91",
+                        "choiceId": "1",
+                        "selected": false
+                    }
+                ]
+            },
+            "validation": {
+                "required": false
+            }
+        },
+        "QID1216457212": {
+            "id": "QID1216457212",
+            "tag": "QID1216457212",
+            "type": "radio",
+            "html": "<p><span style=\"font-size:26px;\"><strong><span style=\"line-height:115%\"><span style=\"line-height:115%\">Scenario </span></span><span style=\"font-family:Arial,Helvetica,sans-serif;\">${e://Field/Rand_Scenario_3}: Player 1 Choice</span></strong></span><br />\n<br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">Please make the following decision as <b>Player 1</b> in this scenario.</span></span></span></p>\n\n<ul>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 defects</b>, Player 1 receives $4 and Player 2 receives $4.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 defects</b> and <b>Player 2 cooperates</b>, Player 1 receives $7 and Player 2 receives $3.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 defects</b>, Player 1 receives $3 and Player 2 receives $7.</span></span></span></p>\n\t</li>\n\t<li class=\"CxSpMiddle\">\n\t<p><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:normal\">If <b>Player 1 cooperates</b> and <b>Player 2 cooperates</b>, Player 1 receives $6 and Player 2 receives $6.</span></span></span></p>\n\t</li>\n</ul>\n\n<p><br />\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\"><span style=\"line-height:107%\">Given the possible outcomes above, which action do you want to choose as Player 1?</span></span></span></span></p>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "Defect"
+                },
+                {
+                    "id": "2",
+                    "html": "Cooperate"
+                }
+            ],
+            "order": {
+                "slots": [
+                    null,
+                    null
+                ],
+                "shuffle": [
+                    "1",
+                    "2"
+                ]
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID1216457213": {
+            "id": "QID1216457213",
+            "tag": "QID1216457213",
+            "type": "radio",
+            "html": "<div><span style=\"font-size:26px;\">End of Part 1</span></div>\n\n<div>&nbsp;</div>\n\n<div><span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\">Data quality is important. We would like to know whether you are still paying attention rather than just clicking &ldquo;Continue.&rdquo; Please now choose the <b>second option</b> from the list (twenty-one to forty percent) and ignore the question below.</span></span></span></div>\n\n<div>&nbsp;</div>\n<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\"><span style=\"line-height:107%\">What is the share?</span></span></span>",
+            "choices": [
+                {
+                    "id": "1",
+                    "html": "0 - 20%"
+                },
+                {
+                    "id": "2",
+                    "html": "21 - 40%"
+                },
+                {
+                    "id": "3",
+                    "html": "41 - 60%"
+                },
+                {
+                    "id": "4",
+                    "html": "61 - 80%"
+                },
+                {
+                    "id": "5",
+                    "html": "81 - 100%"
+                }
+            ],
+            "order": {
+                "slots": [
+                    "1",
+                    "2",
+                    "3",
+                    "4",
+                    "5"
+                ],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": true
+            }
+        },
+        "QID129": {
+            "id": "QID129",
+            "tag": "QID129",
+            "type": "text",
+            "html": "<span style=\"font-size:16px;\"><span style=\"font-family:Arial,Helvetica,sans-serif;\">Our system indicates that you have already completed Part 1. You will be redirected back to experiments.gmu.edu on the next page, where you can <strong>sign up for Part 2 with the following invitation code:</strong><br>\n<br>\n<code style=\"font-size: 20px; font-weight: bold; padding: 0px 6px\" id=\"invitationCode\">EXAMPLE-CODE</code><button style=\"font-size: 14px\" id=\"copyButton\">Copy</button><span id=\"copyFeedback\" style=\"font-size: 12px; padding: 0px 6px\"></span> \n<br>\n<br>\n<strong>Important:</strong> To receive your $10 show-up fee and additional experimental earnings, you must complete Part 2 of this experiment in person at the ICES lab at Mason's Fairfax campus. Check your student e-mail for details regarding the time and date of this portion of the experiment after signing up.</span></span>",
+            "choices": [],
+            "order": {
+                "slots": [],
+                "shuffle": []
+            },
+            "columns": [],
+            "labels": [],
+            "config": {},
+            "validation": {
+                "required": false
+            },
+            "behavior": {
+                "kind": "copy-code"
+            }
+        }
+    },
+    "flow": [
+        {
+            "kind": "set",
+            "id": "FL_29",
+            "fields": [
+                {
+                    "name": "Showup_Fee",
+                    "value": "$10"
+                },
+                {
+                    "name": "Comprehension_Payment",
+                    "value": "$0.50"
+                },
+                {
+                    "name": "id"
+                }
+            ]
+        },
+        {
+            "kind": "block",
+            "id": "FL_14",
+            "blockId": "BL_dj0m2nBNfcpkQbI"
+        },
+        {
+            "kind": "set",
+            "id": "FL_129",
+            "fields": [
+                {
+                    "name": "Mason G#",
+                    "value": "${q://QID127/ChoiceTextEntryValue}"
+                }
+            ]
+        },
+        {
+            "kind": "block",
+            "id": "FL_15",
+            "blockId": "BL_cNINXFKnV5JW00S"
+        },
+        {
+            "kind": "randomizer",
+            "id": "FL_30",
+            "pick": 1,
+            "children": [
+                {
+                    "kind": "group",
+                    "id": "FL_42",
+                    "children": [
+                        {
+                            "kind": "set",
+                            "id": "FL_45",
+                            "fields": [
+                                {
+                                    "name": "Rand_Scenario_1",
+                                    "value": "A"
+                                }
+                            ]
+                        },
+                        {
+                            "kind": "block",
+                            "id": "FL_16",
+                            "blockId": "BL_3lnpzPuOniLPtBk"
+                        },
+                        {
+                            "kind": "randomizer",
+                            "id": "FL_111",
+                            "pick": 1,
+                            "children": [
+                                {
+                                    "kind": "group",
+                                    "id": "FL_49",
+                                    "children": [
+                                        {
+                                            "kind": "set",
+                                            "id": "FL_53",
+                                            "fields": [
+                                                {
+                                                    "name": "Rand_Scenario_3",
+                                                    "value": "B"
+                                                },
+                                                {
+                                                    "name": "Rand_Scenario_2",
+                                                    "value": "C"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_51",
+                                            "blockId": "BL_9mKoag7au9Hj8UK"
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_52",
+                                            "blockId": "BL_bmtVGYclqiuXUUu"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "kind": "group",
+                                    "id": "FL_48",
+                                    "children": [
+                                        {
+                                            "kind": "set",
+                                            "id": "FL_50",
+                                            "fields": [
+                                                {
+                                                    "name": "Rand_Scenario_2",
+                                                    "value": "B"
+                                                },
+                                                {
+                                                    "name": "Rand_Scenario_3",
+                                                    "value": "C"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_17",
+                                            "blockId": "BL_bmtVGYclqiuXUUu"
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_18",
+                                            "blockId": "BL_9mKoag7au9Hj8UK"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "kind": "group",
+                    "id": "FL_97",
+                    "children": [
+                        {
+                            "kind": "set",
+                            "id": "FL_98",
+                            "fields": [
+                                {
+                                    "name": "Rand_Scenario_2",
+                                    "value": "A"
+                                }
+                            ]
+                        },
+                        {
+                            "kind": "block",
+                            "id": "FL_102",
+                            "blockId": "BL_bmtVGYclqiuXUUu"
+                        },
+                        {
+                            "kind": "randomizer",
+                            "id": "FL_112",
+                            "pick": 1,
+                            "children": [
+                                {
+                                    "kind": "group",
+                                    "id": "FL_100",
+                                    "children": [
+                                        {
+                                            "kind": "set",
+                                            "id": "FL_101",
+                                            "fields": [
+                                                {
+                                                    "name": "Rand_Scenario_1",
+                                                    "value": "B"
+                                                },
+                                                {
+                                                    "name": "Rand_Scenario_3",
+                                                    "value": "C"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_99",
+                                            "blockId": "BL_3lnpzPuOniLPtBk"
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_103",
+                                            "blockId": "BL_9mKoag7au9Hj8UK"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "kind": "group",
+                                    "id": "FL_104",
+                                    "children": [
+                                        {
+                                            "kind": "set",
+                                            "id": "FL_105",
+                                            "fields": [
+                                                {
+                                                    "name": "Rand_Scenario_3",
+                                                    "value": "B"
+                                                },
+                                                {
+                                                    "name": "Rand_Scenario_1",
+                                                    "value": "C"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_106",
+                                            "blockId": "BL_9mKoag7au9Hj8UK"
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_108",
+                                            "blockId": "BL_3lnpzPuOniLPtBk"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "kind": "group",
+                    "id": "FL_86",
+                    "children": [
+                        {
+                            "kind": "set",
+                            "id": "FL_87",
+                            "fields": [
+                                {
+                                    "name": "Rand_Scenario_3",
+                                    "value": "A"
+                                }
+                            ]
+                        },
+                        {
+                            "kind": "block",
+                            "id": "FL_92",
+                            "blockId": "BL_9mKoag7au9Hj8UK"
+                        },
+                        {
+                            "kind": "randomizer",
+                            "id": "FL_110",
+                            "pick": 1,
+                            "children": [
+                                {
+                                    "kind": "group",
+                                    "id": "FL_89",
+                                    "children": [
+                                        {
+                                            "kind": "set",
+                                            "id": "FL_90",
+                                            "fields": [
+                                                {
+                                                    "name": "Rand_Scenario_1",
+                                                    "value": "B"
+                                                },
+                                                {
+                                                    "name": "Rand_Scenario_2",
+                                                    "value": "C"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_88",
+                                            "blockId": "BL_3lnpzPuOniLPtBk"
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_91",
+                                            "blockId": "BL_bmtVGYclqiuXUUu"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "kind": "group",
+                                    "id": "FL_93",
+                                    "children": [
+                                        {
+                                            "kind": "set",
+                                            "id": "FL_94",
+                                            "fields": [
+                                                {
+                                                    "name": "Rand_Scenario_2",
+                                                    "value": "B"
+                                                },
+                                                {
+                                                    "name": "Rand_Scenario_1",
+                                                    "value": "C"
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_96",
+                                            "blockId": "BL_bmtVGYclqiuXUUu"
+                                        },
+                                        {
+                                            "kind": "block",
+                                            "id": "FL_109",
+                                            "blockId": "BL_3lnpzPuOniLPtBk"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "kind": "branch",
+            "id": "FL_56",
+            "when": {
+                "kind": "or",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457205",
+                        "choiceId": "2",
+                        "selected": true
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID87",
+                        "choiceId": "2",
+                        "selected": true
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "kind": "set",
+                    "id": "FL_57",
+                    "fields": [
+                        {
+                            "name": "Comprehension_Overview_Correct",
+                            "value": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "kind": "branch",
+            "id": "FL_54",
+            "when": {
+                "kind": "or",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457206",
+                        "choiceId": "1",
+                        "selected": true
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID88",
+                        "choiceId": "1",
+                        "selected": true
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "kind": "set",
+                    "id": "FL_55",
+                    "fields": [
+                        {
+                            "name": "Comprehension_Scenario_1_DG_Correct",
+                            "value": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "kind": "branch",
+            "id": "FL_58",
+            "when": {
+                "kind": "or",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457208",
+                        "choiceId": "2",
+                        "selected": true
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID89",
+                        "choiceId": "2",
+                        "selected": true
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "kind": "set",
+                    "id": "FL_59",
+                    "fields": [
+                        {
+                            "name": "Comprehension_Scenario_2_TG_Correct",
+                            "value": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "kind": "branch",
+            "id": "FL_60",
+            "when": {
+                "kind": "or",
+                "terms": [
+                    {
+                        "kind": "choice",
+                        "qid": "QID1216457211",
+                        "choiceId": "1",
+                        "selected": true
+                    },
+                    {
+                        "kind": "choice",
+                        "qid": "QID91",
+                        "choiceId": "1",
+                        "selected": true
+                    }
+                ]
+            },
+            "children": [
+                {
+                    "kind": "set",
+                    "id": "FL_61",
+                    "fields": [
+                        {
+                            "name": "Comprehension_Scenario_3_PD_Correct",
+                            "value": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "kind": "set",
+            "id": "FL_155",
+            "fields": [
+                {
+                    "name": "Dictator_Game_Choice",
+                    "value": "${q://QID1216457207/ChoiceGroup/SelectedChoices}"
+                }
+            ]
+        },
+        {
+            "kind": "set",
+            "id": "FL_156",
+            "fields": [
+                {
+                    "name": "Prisoners_Dilemma_Choice",
+                    "value": "${q://QID1216457212/ChoiceGroup/SelectedChoices}"
+                }
+            ]
+        },
+        {
+            "kind": "set",
+            "id": "FL_157",
+            "fields": [
+                {
+                    "name": "Trust_Game_P1_Investor_Choice",
+                    "value": "${q://QID1216457210/ChoiceGroup/SelectedChoices}"
+                }
+            ]
+        },
+        {
+            "kind": "set",
+            "id": "FL_158",
+            "fields": [
+                {
+                    "name": "Trust_Game_P2_Trustee_Choice",
+                    "value": "${q://QID1216457209/ChoiceGroup/SelectedChoices}"
+                }
+            ]
+        },
+        {
+            "kind": "block",
+            "id": "FL_19",
+            "blockId": "BL_6tiXzhJ8eshoZW6"
+        },
+        {
+            "kind": "branch",
+            "id": "FL_62",
+            "when": {
+                "kind": "choice",
+                "qid": "QID1216457213",
+                "choiceId": "2",
+                "selected": true
+            },
+            "children": [
+                {
+                    "kind": "set",
+                    "id": "FL_63",
+                    "fields": [
+                        {
+                            "name": "Attention_Check_Correct",
+                            "value": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "kind": "end",
+            "id": "FL_13",
+            "redirectHost": "gmu-ices.sona-systems.com"
+        }
+    ]
+}

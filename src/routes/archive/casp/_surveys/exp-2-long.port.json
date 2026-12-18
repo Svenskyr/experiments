@@ -1,0 +1,65 @@
+{
+    "id": "exp-2-long",
+    "source": "../../../../../references/CASP_B_Exp_2_Long.qsf",
+    "title": "Experiment 2: Predictions (long survey)",
+    "headerScript": "svlib: comprehension checks with per-choice feedback. Ported as the comprehension-check behavior.",
+    "controls": [
+        {
+            "id": "treatment",
+            "label": "Treatment",
+            "options": [
+                {
+                    "label": "1: competitive",
+                    "fields": {
+                        "t": "1"
+                    }
+                },
+                {
+                    "label": "2: other- and self-competitive",
+                    "fields": {
+                        "t": "2"
+                    }
+                }
+            ]
+        }
+    ],
+    "behaviors": {
+        "QID4": {
+            "kind": "comprehension-check",
+            "correct": [
+                "1",
+                "2",
+                "3",
+                "4"
+            ]
+        },
+        "QID6": {
+            "kind": "comprehension-check",
+            "correct": [
+                "1",
+                "2",
+                "3"
+            ]
+        },
+        "QID7": {
+            "kind": "comprehension-check",
+            "correct": [
+                "1",
+                "2",
+                "4"
+            ]
+        },
+        "QID23": {
+            "kind": "sum-to-total",
+            "total": 100
+        },
+        "QID25": {
+            "kind": "sum-to-total",
+            "total": 100
+        },
+        "QID27": {
+            "kind": "sum-to-total",
+            "total": 100
+        }
+    }
+}

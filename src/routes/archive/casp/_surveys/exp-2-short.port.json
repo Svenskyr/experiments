@@ -1,0 +1,178 @@
+{
+    "id": "exp-2-short",
+    "source": "../../../../../references/CASP_B_Exp_2_Short.qsf",
+    "title": "Experiment 2: Predictions (short survey)",
+    "controls": [
+        {
+            "id": "treatment",
+            "label": "Treatment",
+            "options": [
+                {
+                    "label": "Other- and non-competitive",
+                    "picks": {
+                        "FL_36": [
+                            "FL_37"
+                        ]
+                    }
+                },
+                {
+                    "label": "Self-, other-, and non-competitive",
+                    "picks": {
+                        "FL_36": [
+                            "FL_38"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "type-order",
+            "label": "Order of types",
+            "options": [
+                {
+                    "label": "Self → Other → Non",
+                    "picks": {
+                        "FL_6": [
+                            "FL_7"
+                        ],
+                        "FL_41": [
+                            "FL_42"
+                        ]
+                    }
+                },
+                {
+                    "label": "Self → Non → Other",
+                    "picks": {
+                        "FL_6": [
+                            "FL_9"
+                        ],
+                        "FL_41": [
+                            "FL_43"
+                        ]
+                    }
+                },
+                {
+                    "label": "Other → Self → Non",
+                    "picks": {
+                        "FL_6": [
+                            "FL_11"
+                        ],
+                        "FL_41": [
+                            "FL_42"
+                        ]
+                    }
+                },
+                {
+                    "label": "Other → Non → Self",
+                    "picks": {
+                        "FL_6": [
+                            "FL_14"
+                        ],
+                        "FL_41": [
+                            "FL_42"
+                        ]
+                    }
+                },
+                {
+                    "label": "Non → Other → Self",
+                    "picks": {
+                        "FL_6": [
+                            "FL_13"
+                        ],
+                        "FL_41": [
+                            "FL_43"
+                        ]
+                    }
+                },
+                {
+                    "label": "Non → Self → Other",
+                    "picks": {
+                        "FL_6": [
+                            "FL_12"
+                        ],
+                        "FL_41": [
+                            "FL_43"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "trait-order",
+            "label": "Order of traits",
+            "options": [
+                {
+                    "label": "Generous, Cooperative, Trustworthy, Trusting",
+                    "picks": {
+                        "FL_27": [
+                            "FL_28"
+                        ],
+                        "FL_44": [
+                            "FL_45"
+                        ]
+                    }
+                },
+                {
+                    "label": "Generous, Trustworthy, Trusting, Cooperative",
+                    "picks": {
+                        "FL_27": [
+                            "FL_29"
+                        ],
+                        "FL_44": [
+                            "FL_46"
+                        ]
+                    }
+                },
+                {
+                    "label": "Trustworthy, Trusting, Generous, Cooperative",
+                    "picks": {
+                        "FL_27": [
+                            "FL_30"
+                        ],
+                        "FL_44": [
+                            "FL_47"
+                        ]
+                    }
+                },
+                {
+                    "label": "Trustworthy, Trusting, Cooperative, Generous",
+                    "picks": {
+                        "FL_27": [
+                            "FL_31"
+                        ],
+                        "FL_44": [
+                            "FL_48"
+                        ]
+                    }
+                },
+                {
+                    "label": "Cooperative, Generous, Trustworthy, Trusting",
+                    "picks": {
+                        "FL_27": [
+                            "FL_32"
+                        ],
+                        "FL_44": [
+                            "FL_49"
+                        ]
+                    }
+                },
+                {
+                    "label": "Cooperative, Trustworthy, Trusting, Generous",
+                    "picks": {
+                        "FL_27": [
+                            "FL_33"
+                        ],
+                        "FL_44": [
+                            "FL_50"
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "behaviors": {
+        "QID4": {
+            "ignore": "Warns Internet Explorer 8 users."
+        }
+    }
+}

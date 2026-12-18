@@ -1,0 +1,157 @@
+{
+    "id": "exp-part-2",
+    "source": "../../../../../references/CASP_exp_part_2.qsf",
+    "title": "Experiment 1, Part 2: Competition",
+    "controls": [
+        {
+            "id": "treatment",
+            "label": "Treatment",
+            "options": [
+                {
+                    "label": "Group 1: piece rate, tournament",
+                    "picks": {
+                        "FL_5": [
+                            "FL_135",
+                            "FL_131"
+                        ]
+                    }
+                },
+                {
+                    "label": "Group 2: piece rate, other-tournament, self-tournament",
+                    "picks": {
+                        "FL_5": [
+                            "FL_131",
+                            "FL_135"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "id": "task-order",
+            "label": "Tournament order (Group 2)",
+            "options": [
+                {
+                    "label": "Other → Self",
+                    "picks": {
+                        "FL_32": [
+                            "FL_38"
+                        ]
+                    }
+                },
+                {
+                    "label": "Self → Other",
+                    "picks": {
+                        "FL_32": [
+                            "FL_39"
+                        ]
+                    }
+                }
+            ]
+        }
+    ],
+    "forbid": [
+        "\\bG\\d{6,}"
+    ],
+    "allow": [
+        "G12345678",
+        "G123456789"
+    ],
+    "messages": {
+        "MS_00VP9mMtbNgthsy/VE_CUSTOM_VALIDATION_1": "Please follow the example format: \"G123456789\""
+    },
+    "behaviors": {
+        "QID3": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID65": {
+            "kind": "timed-sums",
+            "seconds": 180,
+            "fromJs": {
+                "scoreField": "task_id = \"([^\"]+)\"",
+                "focusField": "setEmbeddedData\\(\"(t\\d_focus_lost_count)\""
+            }
+        },
+        "QID66": {
+            "kind": "timed-sums",
+            "seconds": 180,
+            "fromJs": {
+                "scoreField": "task_id = \"([^\"]+)\"",
+                "focusField": "setEmbeddedData\\(\"(t\\d_focus_lost_count)\""
+            }
+        },
+        "QID67": {
+            "kind": "timed-sums",
+            "seconds": 180,
+            "fromJs": {
+                "scoreField": "task_id = \"([^\"]+)\"",
+                "focusField": "setEmbeddedData\\(\"(t\\d_focus_lost_count)\""
+            }
+        },
+        "QID69": {
+            "kind": "timed-sums",
+            "seconds": 180,
+            "fromJs": {
+                "scoreField": "task_id = \"([^\"]+)\"",
+                "focusField": "setEmbeddedData\\(\"(t\\d_focus_lost_count)\""
+            }
+        },
+        "QID70": {
+            "kind": "timed-sums",
+            "seconds": 180,
+            "fromJs": {
+                "scoreField": "task_id = \"([^\"]+)\"",
+                "focusField": "setEmbeddedData\\(\"(t\\d_focus_lost_count)\""
+            }
+        },
+        "QID115": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID121": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID11": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID119": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID120": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID14": {
+            "kind": "disclosure",
+            "fromJs": {
+                "label": "expandButton\\.innerHTML = \"([^\"]+)\"",
+                "html": "expandedParagraph\\.innerHTML = `([\\s\\S]*?)`"
+            }
+        },
+        "QID62": {
+            "ignore": "Declares a key filter but never attaches it."
+        }
+    }
+}
